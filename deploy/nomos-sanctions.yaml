@@ -1,0 +1,121 @@
+# A registered YAML is public and cannot be edited in place: a change needs updateMiner.
+version: "1"
+kind: miner
+slug: nomos-sanctions
+protocol: generic
+name: Nomos Sanctions Name Screening
+description: >-
+  Screens the name of a person, company, vessel or aircraft against three public sanctions lists:
+  the US OFAC SDN list, the UN Security Council consolidated list and the EU consolidated financial
+  sanctions list. Compares spellings, aliases and transliterations, and uses country, birth year and
+  type, when given, to raise or lower the score. Crypto wallet addresses are compared exactly with
+  those that the lists give. Every hit carries the matched entry, its reasons,
+  the programme, a source link and the date of the list. A name match is a candidate, not an
+  identification. It does not cover other lists, sectoral measures without an asset freeze, or
+  ownership rules.
+base_url: https://nomos-production-efbb2e75.up.railway.app
+
+endpoints:
+  - path: /sanctions
+    external_path: /sanctions
+    method: GET
+    description: >-
+      Screen one name against the OFAC SDN, UN and EU consolidated sanctions lists. Send only the name
+      or wallet address in "name"; put the country, birth year and type in their own parameters when the question states
+      them. Returns matched (true for a listed name or strong alias, false when none was found, null
+      when there are only undecided candidates or the input is not a name that can be screened), the
+      matching entries, the lists checked with their dates, a score from 0 to 1 and a summary in plain English.
+    intents: [SANCTIONS_SCREENING_MATCH_GENERAL]
+    params:
+      query:
+        required:
+          - name: name
+            type: string
+            intents: ["*"]
+            description: >-
+              The person, company, vessel or aircraft name to screen, exactly as written in the
+              question and in any alphabet, or a crypto wallet address. No birth date, country, list
+              name or other words. If the question asks about several names, give all of them,
+              separated by semicolons or line breaks; each is screened on its own, at most eight. At most 300
+              characters, with at least one letter or digit.
+        optional:
+          - name: country
+            type: string
+            intents: ["*"]
+            description: >-
+              Country the question links to the name (nationality, residence or registration), as an
+              English name or ISO 3166-1 code, for example "Cyprus" or "CY". Leave out when the
+              question gives none. At most 100 characters.
+          - name: birth_year
+            type: integer
+            intents: ["*"]
+            description: >-
+              Year of birth of a person as four digits, from 1800 to the current year, for example
+              1974. Take only the year from a full date. Leave out when the question gives none.
+          - name: type
+            type: string
+            intents: ["*"]
+            description: What the name belongs to. Leave out when the question does not make it clear.
+            accepted_fields:
+              - value: person
+                intents: ["*"]
+                description: A natural person.
+              - value: entity
+                intents: ["*"]
+                description: A company, organisation or group.
+              - value: vessel
+                intents: ["*"]
+                description: A ship.
+              - value: aircraft
+                intents: ["*"]
+                description: An aircraft.
+              - value: other
+                intents: ["*"]
+                description: Listed, but none of the above.
+
+semantics:
+  signal_mapping:
+    confidence_field: match_score
+    label_field: verdict
+    reason_field: summary
+  supported_intents:
+    - SANCTIONS_SCREENING_MATCH_GENERAL
+
+intent_mapping:
+  SANCTIONS_SCREENING_MATCH_GENERAL:
+    endpoint: /sanctions
+    input:
+      name:
+        from: name
+        how: "Only the name to screen, as written in the question, without birth date, country or list names. Several names are separated by semicolons."
+    output:
+      name: { path: name }
+      matched: { path: matched }
+      matches:
+        path: "matches[].entry_name"
+        how: "The names of the matching list entries, copied as they are."
+      lists: { path: lists }
+      match_score: { path: match_score, unit: fraction }
+
+errors:
+  message_path: error.message
+  code_path: error.code
+
+limitations:
+  - code: MAX_PARAM_LENGTH
+    message: name must be at most 300 characters
+    param: name
+    property: length
+    value_num: 300
+    operator: lte
+  - code: MAX_PARAM_LENGTH
+    message: country must be at most 100 characters; a longer value is not used, and the answer says so
+    param: country
+    property: length
+    value_num: 100
+    operator: lte
+
+rate_limit_per_sec: 5
+cache_ttl_sec: 0
+circuit_threshold: 5
+circuit_cooldown_seconds: 30

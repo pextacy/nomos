@@ -1,0 +1,16 @@
+node_modules/
+lists/raw/
+# Holds converted UN data, which may not be redistributed (lists/TERMS.md).
+# Everyone builds it from the publishers with: npm run lists
+lists/data/lists.json
+# Evaluation material must not be public before review (Telegraph rules)
+cases/data/
+cases/out/
+.env*
+# Working notes of the owner
+evidence/SUBMISSION.md
+docs/CLAUDE.md
+docs/PHASES.md
+docs/PLAN.md
+docs/PRD.md
+.DS_Store

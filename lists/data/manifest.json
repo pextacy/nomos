@@ -1,0 +1,32 @@
+[
+  {
+    "id": "OFAC_SDN",
+    "name": "OFAC Specially Designated Nationals and Blocked Persons List",
+    "page": "https://sanctionslist.ofac.treas.gov/Home/SdnList",
+    "download": "https://www.treasury.gov/ofac/downloads/sdn.xml",
+    "data_date": "2026-12-18",
+    "retrieved_at": "2027-01-01T16:39:20.894Z",
+    "sha256": "85678d080394baa053f1cd85ad69e1a3586d781ea17e371e1cc9ef8de4623873",
+    "entries": 19635
+  },
+  {
+    "id": "UN_SC",
+    "name": "United Nations Security Council Consolidated List",
+    "page": "https://main.un.org/securitycouncil/en/content/un-sc-consolidated-list",
+    "download": "https://scsanctions.un.org/resources/xml/en/consolidated.xml",
+    "data_date": "2027-01-01",
+    "retrieved_at": "2027-01-01T16:37:07.790Z",
+    "sha256": "ac123f02d4bc06c3e8c8fdfcdfb3bacb1fe77e5c0a25f6956e67c640751dc543",
+    "entries": 1008
+  },
+  {
+    "id": "EU_FSF",
+    "name": "EU Consolidated Financial Sanctions List",
+    "page": "https://data.europa.eu/data/datasets/consolidated-list-of-persons-groups-and-entities-subject-to-eu-financial-sanctions",
+    "download": "https://webgate.ec.europa.eu/fsd/fsf/public/files/xmlFullSanctionsList_1_1/content?token=dG9rZW4tMjAxNw",
+    "data_date": "2026-12-16",
+    "retrieved_at": "2027-01-01T16:38:11.368Z",
+    "sha256": "af6edb0865138980c1c556cc32e0572da2fd8d9fef3d4cecc9555428f13a434a",
+    "entries": 8009
+  }
+]

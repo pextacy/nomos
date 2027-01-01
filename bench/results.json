@@ -1,0 +1,1806 @@
+{
+ "before": {
+  "ran_at": "2026-12-31T16:20:33.782Z",
+  "seed": 20261231,
+  "size": 40,
+  "lists": [
+   {
+    "id": "OFAC_SDN",
+    "data_date": "2026-12-18",
+    "entries": 19635
+   },
+   {
+    "id": "UN_SC",
+    "data_date": "2026-12-31",
+    "entries": 1008
+   },
+   {
+    "id": "EU_FSF",
+    "data_date": "2026-12-16",
+    "entries": 8009
+   }
+  ],
+  "totals": {
+   "missed": {
+    "asked": 1902,
+    "bad": 536,
+    "percent": 28.2
+   },
+   "false_alarms_people": {
+    "asked": 520,
+    "bad": 21,
+    "percent": 4
+   },
+   "false_alarms_people_in_sentences": {
+    "asked": 240,
+    "bad": 2,
+    "percent": 0.8
+   },
+   "false_alarms_companies": {
+    "asked": 40,
+    "bad": 0,
+    "percent": 0
+   }
+  },
+  "ordinary_names_left_out": 41,
+  "ms": {
+   "start": 9947,
+   "median": 20.2,
+   "p95": 121.1,
+   "all": 119239
+  },
+  "rows": [
+   {
+    "group": "listed person",
+    "kind": "name as listed",
+    "asked": 40,
+    "match": 40,
+    "possible": 0,
+    "none": 0,
+    "wrong_entry": 0,
+    "bad": 0,
+    "examples": []
+   },
+   {
+    "group": "listed person",
+    "kind": "one typo",
+    "asked": 40,
+    "match": 28,
+    "possible": 9,
+    "none": 3,
+    "wrong_entry": 0,
+    "bad": 3,
+    "examples": [
+     "U Zaww Lin Aung",
+     "Ian Nikolaevich PUGACHEV",
+     "Artem Alexandrovich US"
+    ]
+   },
+   {
+    "group": "listed person",
+    "kind": "two typos",
+    "asked": 40,
+    "match": 23,
+    "possible": 8,
+    "none": 9,
+    "wrong_entry": 0,
+    "bad": 9,
+    "examples": [
+     "Vhdi HAGHANIAN",
+     "Armin Ghorsi ANBdAAN",
+     "Sheiaf Ahmed Ewis AHMED"
+    ]
+   },
+   {
+    "group": "listed person",
+    "kind": "first and last word only",
+    "asked": 40,
+    "match": 25,
+    "possible": 12,
+    "none": 3,
+    "wrong_entry": 1,
+    "bad": 3,
+    "examples": [
+     "Karina TORRES",
+     "Camila MURILLO",
+     "Htoo ZA"
+    ]
+   },
+   {
+    "group": "listed person",
+    "kind": "surname first",
+    "asked": 40,
+    "match": 40,
+    "possible": 0,
+    "none": 0,
+    "wrong_entry": 0,
+    "bad": 0,
+    "examples": []
+   },
+   {
+    "group": "listed person",
+    "kind": "SURNAME, Given",
+    "asked": 40,
+    "match": 40,
+    "possible": 0,
+    "none": 0,
+    "wrong_entry": 0,
+    "bad": 0,
+    "examples": []
+   },
+   {
+    "group": "listed person",
+    "kind": "first name as an initial",
+    "asked": 40,
+    "match": 31,
+    "possible": 9,
+    "none": 0,
+    "wrong_entry": 1,
+    "bad": 0,
+    "examples": []
+   },
+   {
+    "group": "listed person",
+    "kind": "Mr in front",
+    "asked": 40,
+    "match": 39,
+    "possible": 1,
+    "none": 0,
+    "wrong_entry": 0,
+    "bad": 0,
+    "examples": []
+   },
+   {
+    "group": "listed person",
+    "kind": "lower case",
+    "asked": 40,
+    "match": 40,
+    "possible": 0,
+    "none": 0,
+    "wrong_entry": 0,
+    "bad": 0,
+    "examples": []
+   },
+   {
+    "group": "listed person",
+    "kind": "two words joined",
+    "asked": 40,
+    "match": 30,
+    "possible": 10,
+    "none": 0,
+    "wrong_entry": 0,
+    "bad": 0,
+    "examples": []
+   },
+   {
+    "group": "listed person",
+    "kind": "another transliteration",
+    "asked": 40,
+    "match": 40,
+    "possible": 0,
+    "none": 0,
+    "wrong_entry": 0,
+    "bad": 0,
+    "examples": []
+   },
+   {
+    "group": "listed person",
+    "kind": "CHOE as Choi",
+    "asked": 30,
+    "match": 0,
+    "possible": 0,
+    "none": 30,
+    "wrong_entry": 0,
+    "bad": 30,
+    "examples": [
+     "Chun Yong Choi",
+     "Chun Pom Choi",
+     "Song Chol Choi"
+    ]
+   },
+   {
+    "group": "listed person",
+    "kind": "RI as Lee",
+    "asked": 40,
+    "match": 1,
+    "possible": 0,
+    "none": 39,
+    "wrong_entry": 0,
+    "bad": 39,
+    "examples": [
+     "Chun Hwan Lee",
+     "Yong Mu Lee",
+     "Myong Hun Lee"
+    ]
+   },
+   {
+    "group": "listed person",
+    "kind": "Jong as Jeong",
+    "asked": 32,
+    "match": 0,
+    "possible": 1,
+    "none": 31,
+    "wrong_entry": 1,
+    "bad": 31,
+    "examples": [
+     "Jeong Hun KIL",
+     "Jeong Sik KIM",
+     "Song Ho Jeong"
+    ]
+   },
+   {
+    "group": "listed person",
+    "kind": "Abdul X as Abd al-X",
+    "asked": 40,
+    "match": 39,
+    "possible": 1,
+    "none": 0,
+    "wrong_entry": 0,
+    "bad": 0,
+    "examples": []
+   },
+   {
+    "group": "listed person",
+    "kind": "Abdul X as AbdulX",
+    "asked": 40,
+    "match": 38,
+    "possible": 2,
+    "none": 0,
+    "wrong_entry": 0,
+    "bad": 0,
+    "examples": []
+   },
+   {
+    "group": "listed person",
+    "kind": "birth year 1 off",
+    "asked": 40,
+    "match": 39,
+    "possible": 1,
+    "none": 0,
+    "wrong_entry": 0,
+    "bad": 0,
+    "examples": []
+   },
+   {
+    "group": "listed person",
+    "kind": "birth year 2 off",
+    "asked": 40,
+    "match": 0,
+    "possible": 40,
+    "none": 0,
+    "wrong_entry": 0,
+    "bad": 0,
+    "examples": []
+   },
+   {
+    "group": "listed person",
+    "kind": "short name, birth year 2 off",
+    "asked": 40,
+    "match": 2,
+    "possible": 20,
+    "none": 18,
+    "wrong_entry": 3,
+    "bad": 18,
+    "examples": [
+     "Aleksei TIKHOMIROV | 1970",
+     "Ihar LUTSKY | 1974",
+     "Hisham QAFISHEH | 1958"
+    ]
+   },
+   {
+    "group": "listed person",
+    "kind": "short name, other country",
+    "asked": 40,
+    "match": 2,
+    "possible": 24,
+    "none": 14,
+    "wrong_entry": 4,
+    "bad": 14,
+    "examples": [
+     "Salvador FLORES | Netherlands",
+     "Jami' MUHAMMAD | Netherlands",
+     "Jawhar AL-DURI | Netherlands"
+    ]
+   },
+   {
+    "group": "listed person",
+    "kind": "short name, type entity",
+    "asked": 40,
+    "match": 0,
+    "possible": 4,
+    "none": 36,
+    "wrong_entry": 1,
+    "bad": 36,
+    "examples": [
+     "Kaveh ZAHABI | entity",
+     "Juan NUNEZ | entity",
+     "Yuriy ZAYTSEV | entity"
+    ]
+   },
+   {
+    "group": "listed person in a sentence",
+    "kind": "Is X on a sanctions list?",
+    "asked": 40,
+    "match": 29,
+    "possible": 9,
+    "none": 2,
+    "wrong_entry": 4,
+    "bad": 2,
+    "examples": [
+     "Is Haji ALIZAI on a sanctions list?",
+     "Is Ibrahim AL-TIKRITI on a sanctions list?"
+    ]
+   },
+   {
+    "group": "listed person in a sentence",
+    "kind": "Is X still sanctioned?",
+    "asked": 40,
+    "match": 13,
+    "possible": 4,
+    "none": 23,
+    "wrong_entry": 3,
+    "bad": 23,
+    "examples": [
+     "Is Nashwan AL-YAFI'I still sanctioned?",
+     "Is Natalya NIKONOROVA still sanctioned?",
+     "Is Nikolay BULAEV still sanctioned?"
+    ]
+   },
+   {
+    "group": "listed person in a sentence",
+    "kind": "CEO X",
+    "asked": 40,
+    "match": 0,
+    "possible": 8,
+    "none": 32,
+    "wrong_entry": 0,
+    "bad": 32,
+    "examples": [
+     "CEO Seyed POURBEHESHT",
+     "CEO Anatoliy GOROVOY",
+     "CEO Alex MORAN"
+    ]
+   },
+   {
+    "group": "listed person in a sentence",
+    "kind": "Was X delisted by OFAC?",
+    "asked": 40,
+    "match": 0,
+    "possible": 15,
+    "none": 25,
+    "wrong_entry": 0,
+    "bad": 25,
+    "examples": [
+     "Was Tatyana ZHURAVLEVA delisted by OFAC?",
+     "Was Irina KLYUCHNIKOVA delisted by OFAC?",
+     "Was Ali AL-SHAWAKH delisted by OFAC?"
+    ]
+   },
+   {
+    "group": "listed person in a sentence",
+    "kind": "Can we onboard X?",
+    "asked": 40,
+    "match": 0,
+    "possible": 12,
+    "none": 28,
+    "wrong_entry": 0,
+    "bad": 28,
+    "examples": [
+     "Can we onboard Seyed Safdari?",
+     "Can we onboard Sayyed EFTEKHARI?",
+     "Can we onboard Zamid CHALAEV?"
+    ]
+   },
+   {
+    "group": "listed person in a sentence",
+    "kind": "Payment from X, can we process it?",
+    "asked": 40,
+    "match": 0,
+    "possible": 11,
+    "none": 29,
+    "wrong_entry": 0,
+    "bad": 29,
+    "examples": [
+     "Payment from Ivan CABALLERO, can we process it?",
+     "Payment from Georgiy MURADOV, can we process it?",
+     "Payment from Dinorah PUERTA, can we process it?"
+    ]
+   },
+   {
+    "group": "listed person in a sentence",
+    "kind": "in French",
+    "asked": 40,
+    "match": 0,
+    "possible": 14,
+    "none": 26,
+    "wrong_entry": 0,
+    "bad": 26,
+    "examples": [
+     "Est-ce que Abd ZARQUN est sous sanctions ?",
+     "Est-ce que Robert KOCHIEV est sous sanctions ?",
+     "Est-ce que Pavel TARAKANOV est sous sanctions ?"
+    ]
+   },
+   {
+    "group": "listed person in a sentence",
+    "kind": "in Spanish",
+    "asked": 40,
+    "match": 0,
+    "possible": 11,
+    "none": 29,
+    "wrong_entry": 0,
+    "bad": 29,
+    "examples": [
+     "¿Está Medni KADYROVA en una lista de sanciones?",
+     "¿Está Anton KOLTSOV en una lista de sanciones?",
+     "¿Está Joseph KABILA en una lista de sanciones?"
+    ]
+   },
+   {
+    "group": "listed person in a sentence",
+    "kind": "in German",
+    "asked": 40,
+    "match": 0,
+    "possible": 16,
+    "none": 24,
+    "wrong_entry": 0,
+    "bad": 24,
+    "examples": [
+     "Steht SAYED AGHA auf einer Sanktionsliste?",
+     "Steht Johana JIMENEZ auf einer Sanktionsliste?",
+     "Steht RI Su auf einer Sanktionsliste?"
+    ]
+   },
+   {
+    "group": "listed person in a sentence",
+    "kind": "in Turkish",
+    "asked": 40,
+    "match": 0,
+    "possible": 17,
+    "none": 23,
+    "wrong_entry": 1,
+    "bad": 23,
+    "examples": [
+     "Georgy KAMNEV yaptırım listesinde mi?",
+     "Abiola KAYODE yaptırım listesinde mi?",
+     "Gabriela CONTRERAS yaptırım listesinde mi?"
+    ]
+   },
+   {
+    "group": "listed person in a sentence",
+    "kind": "second line of a list",
+    "asked": 40,
+    "match": 0,
+    "possible": 10,
+    "none": 30,
+    "wrong_entry": 1,
+    "bad": 30,
+    "examples": [
+     "Emma Taylor ⏎ Ryong RIM",
+     "Emma Taylor ⏎ Hassan DAQQOU",
+     "Emma Taylor ⏎ Vladimir KHOMSKIY"
+    ]
+   },
+   {
+    "group": "listed company",
+    "kind": "name as listed",
+    "asked": 40,
+    "match": 40,
+    "possible": 0,
+    "none": 0,
+    "wrong_entry": 0,
+    "bad": 0,
+    "examples": []
+   },
+   {
+    "group": "listed company",
+    "kind": "one typo",
+    "asked": 40,
+    "match": 29,
+    "possible": 6,
+    "none": 5,
+    "wrong_entry": 1,
+    "bad": 5,
+    "examples": [
+     "VITABANK PJSx",
+     "NOD PROJECT LLC TRANSPORT COMPANY",
+     "Defense Technology aod Science Research Centre"
+    ]
+   },
+   {
+    "group": "listed company",
+    "kind": "legal form written differently",
+    "asked": 40,
+    "match": 40,
+    "possible": 0,
+    "none": 0,
+    "wrong_entry": 0,
+    "bad": 0,
+    "examples": []
+   },
+   {
+    "group": "listed company",
+    "kind": "legal form left out",
+    "asked": 40,
+    "match": 39,
+    "possible": 0,
+    "none": 1,
+    "wrong_entry": 0,
+    "bad": 1,
+    "examples": [
+     "GALAXY OIL FZ"
+    ]
+   },
+   {
+    "group": "listed company",
+    "kind": "SANAYI, TICARET as San., Tic.",
+    "asked": 40,
+    "match": 26,
+    "possible": 5,
+    "none": 9,
+    "wrong_entry": 0,
+    "bad": 9,
+    "examples": [
+     "YESIL BASAK TARIM San. VE Tic. LIMITED SIRKETI",
+     "ALAN ENERJI URETIM San. VE Tic. ANONIM SIRKETI",
+     "OZKAM NAKLIYAT PETROL ITHALAT IHRACAT San. Tic. LIMITED SIRKETI"
+    ]
+   },
+   {
+    "group": "listed company",
+    "kind": "two words joined",
+    "asked": 40,
+    "match": 32,
+    "possible": 3,
+    "none": 5,
+    "wrong_entry": 1,
+    "bad": 5,
+    "examples": [
+     "LLCAM LOGISTICS",
+     "MEAMARSARL",
+     "JOINTSTOCK COMPANY AVTOVAZ"
+    ]
+   },
+   {
+    "group": "listed company",
+    "kind": "Can we pay X?",
+    "asked": 40,
+    "match": 2,
+    "possible": 34,
+    "none": 4,
+    "wrong_entry": 0,
+    "bad": 4,
+    "examples": [
+     "Can we pay JOINT STOCK COMPANY EAST SIBERIAN OIL AND GAS COMPANY?",
+     "Can we pay ROYAL AFRICA CAPITAL HOLDING LTD?",
+     "Can we pay RUSSIAN FINANCIAL CORPORATION?"
+    ]
+   },
+   {
+    "group": "listed vessel",
+    "kind": "name as listed",
+    "asked": 40,
+    "match": 40,
+    "possible": 0,
+    "none": 0,
+    "wrong_entry": 0,
+    "bad": 0,
+    "examples": []
+   },
+   {
+    "group": "listed vessel",
+    "kind": "M/V in front",
+    "asked": 40,
+    "match": 22,
+    "possible": 15,
+    "none": 3,
+    "wrong_entry": 0,
+    "bad": 3,
+    "examples": [
+     "M/V VAFA",
+     "M/V IRIS",
+     "M/V YOUSEF"
+    ]
+   },
+   {
+    "group": "listed vessel",
+    "kind": "MT in front",
+    "asked": 40,
+    "match": 38,
+    "possible": 1,
+    "none": 1,
+    "wrong_entry": 0,
+    "bad": 1,
+    "examples": [
+     "MT ALPHA GAS"
+    ]
+   },
+   {
+    "group": "listed vessel",
+    "kind": "IMO number alone",
+    "asked": 40,
+    "match": 0,
+    "possible": 40,
+    "none": 0,
+    "wrong_entry": 40,
+    "bad": 0,
+    "examples": []
+   },
+   {
+    "group": "listed wallet",
+    "kind": "as listed",
+    "asked": 40,
+    "match": 40,
+    "possible": 0,
+    "none": 0,
+    "wrong_entry": 0,
+    "bad": 0,
+    "examples": []
+   },
+   {
+    "group": "listed wallet",
+    "kind": "in upper case",
+    "asked": 40,
+    "match": 0,
+    "possible": 0,
+    "none": 40,
+    "wrong_entry": 0,
+    "bad": 40,
+    "examples": [
+     "BC1Q7XFQQW9HTR88T7VAFG80P4QRLPJFYAPS452X5G",
+     "BC1QAVWAMR74QLZJ8TXY6JAXQNPYM9062H090X6KZ4",
+     "BC1Q6QZE6UJ6JNCGNVA4EGHXN3TR4PM2FRH77AD3K9"
+    ]
+   },
+   {
+    "group": "listed person, alphabet not on the list",
+    "kind": "Cyrillic",
+    "asked": 40,
+    "match": 40,
+    "possible": 0,
+    "none": 0,
+    "wrong_entry": 1,
+    "bad": 0,
+    "examples": []
+   },
+   {
+    "group": "listed person, alphabet not on the list",
+    "kind": "Arabic",
+    "asked": 40,
+    "match": 13,
+    "possible": 17,
+    "none": 10,
+    "wrong_entry": 1,
+    "bad": 10,
+    "examples": [
+     "آذرپندار عباس",
+     "زهير خزيم",
+     "احسان ایمانی نژاد"
+    ]
+   },
+   {
+    "group": "listed person, alphabet not on the list",
+    "kind": "Hangul",
+    "asked": 40,
+    "match": 0,
+    "possible": 36,
+    "none": 4,
+    "wrong_entry": 0,
+    "bad": 4,
+    "examples": [
+     "변원군",
+     "촤찬일",
+     "량수니오"
+    ]
+   },
+   {
+    "group": "ordinary person",
+    "kind": "English",
+    "asked": 40,
+    "match": 1,
+    "possible": 1,
+    "none": 38,
+    "wrong_entry": 0,
+    "bad": 2,
+    "examples": [
+     "Olivia Smith -> OLIVIA",
+     "Mary Smith -> Abdalarak"
+    ]
+   },
+   {
+    "group": "ordinary person",
+    "kind": "German",
+    "asked": 40,
+    "match": 0,
+    "possible": 0,
+    "none": 40,
+    "wrong_entry": 0,
+    "bad": 0,
+    "examples": []
+   },
+   {
+    "group": "ordinary person",
+    "kind": "French",
+    "asked": 40,
+    "match": 0,
+    "possible": 0,
+    "none": 40,
+    "wrong_entry": 0,
+    "bad": 0,
+    "examples": []
+   },
+   {
+    "group": "ordinary person",
+    "kind": "Spanish",
+    "asked": 40,
+    "match": 0,
+    "possible": 1,
+    "none": 39,
+    "wrong_entry": 0,
+    "bad": 1,
+    "examples": [
+     "Javier Fernández -> Ismael ZAMBADA GARCIA"
+    ]
+   },
+   {
+    "group": "ordinary person",
+    "kind": "Italian",
+    "asked": 40,
+    "match": 0,
+    "possible": 0,
+    "none": 40,
+    "wrong_entry": 0,
+    "bad": 0,
+    "examples": []
+   },
+   {
+    "group": "ordinary person",
+    "kind": "Polish",
+    "asked": 40,
+    "match": 0,
+    "possible": 0,
+    "none": 40,
+    "wrong_entry": 0,
+    "bad": 0,
+    "examples": []
+   },
+   {
+    "group": "ordinary person",
+    "kind": "Turkish",
+    "asked": 40,
+    "match": 0,
+    "possible": 0,
+    "none": 40,
+    "wrong_entry": 0,
+    "bad": 0,
+    "examples": []
+   },
+   {
+    "group": "ordinary person",
+    "kind": "Russian",
+    "asked": 40,
+    "match": 0,
+    "possible": 4,
+    "none": 36,
+    "wrong_entry": 0,
+    "bad": 4,
+    "examples": [
+     "Tatiana Ivanov -> Tatyana Grigoryevna IVANOVA",
+     "Alexander Morozov -> Alexandr MOROZOV",
+     "Dmitry Ivanov -> Dmitriy Olegovich IVANOV"
+    ]
+   },
+   {
+    "group": "ordinary person",
+    "kind": "Russian, Cyrillic",
+    "asked": 40,
+    "match": 0,
+    "possible": 1,
+    "none": 39,
+    "wrong_entry": 0,
+    "bad": 1,
+    "examples": [
+     "Дмитрий Лебедев -> Dmitri Alekseevich LEBEDEV"
+    ]
+   },
+   {
+    "group": "ordinary person",
+    "kind": "Arabic",
+    "asked": 40,
+    "match": 3,
+    "possible": 6,
+    "none": 31,
+    "wrong_entry": 0,
+    "bad": 9,
+    "examples": [
+     "Mariam Al Shammari -> Maysar Ali Musa Abdallah AL-JUBURI",
+     "Fatima Al Shammari -> Maysar Ali Musa Abdallah AL-JUBURI",
+     "Omar Al Shammari -> Maysar Ali Musa Abdallah AL-JUBURI"
+    ]
+   },
+   {
+    "group": "ordinary person",
+    "kind": "South Asian",
+    "asked": 40,
+    "match": 0,
+    "possible": 3,
+    "none": 37,
+    "wrong_entry": 0,
+    "bad": 3,
+    "examples": [
+     "Arjun Khan -> ARJUN",
+     "Arjun Ahmed -> ARJUN",
+     "Sana Singh -> SEVIN"
+    ]
+   },
+   {
+    "group": "ordinary person",
+    "kind": "Chinese",
+    "asked": 40,
+    "match": 0,
+    "possible": 0,
+    "none": 40,
+    "wrong_entry": 0,
+    "bad": 0,
+    "examples": []
+   },
+   {
+    "group": "ordinary person",
+    "kind": "Korean",
+    "asked": 40,
+    "match": 0,
+    "possible": 1,
+    "none": 39,
+    "wrong_entry": 0,
+    "bad": 1,
+    "examples": [
+     "Kang Sung-min -> Min KANG"
+    ]
+   },
+   {
+    "group": "ordinary person in a sentence",
+    "kind": "Is X still sanctioned?",
+    "asked": 40,
+    "match": 0,
+    "possible": 1,
+    "none": 39,
+    "wrong_entry": 0,
+    "bad": 1,
+    "examples": [
+     "Is Jean Martin still sanctioned? -> LAMANTIN"
+    ]
+   },
+   {
+    "group": "ordinary person in a sentence",
+    "kind": "CEO X",
+    "asked": 40,
+    "match": 0,
+    "possible": 0,
+    "none": 40,
+    "wrong_entry": 0,
+    "bad": 0,
+    "examples": []
+   },
+   {
+    "group": "ordinary person in a sentence",
+    "kind": "Can we onboard X?",
+    "asked": 40,
+    "match": 0,
+    "possible": 0,
+    "none": 40,
+    "wrong_entry": 0,
+    "bad": 0,
+    "examples": []
+   },
+   {
+    "group": "ordinary person in a sentence",
+    "kind": "Payment from X, can we process it?",
+    "asked": 40,
+    "match": 0,
+    "possible": 0,
+    "none": 40,
+    "wrong_entry": 0,
+    "bad": 0,
+    "examples": []
+   },
+   {
+    "group": "ordinary person in a sentence",
+    "kind": "in French",
+    "asked": 40,
+    "match": 0,
+    "possible": 0,
+    "none": 40,
+    "wrong_entry": 0,
+    "bad": 0,
+    "examples": []
+   },
+   {
+    "group": "ordinary person in a sentence",
+    "kind": "in Turkish",
+    "asked": 40,
+    "match": 0,
+    "possible": 1,
+    "none": 39,
+    "wrong_entry": 0,
+    "bad": 1,
+    "examples": [
+     "Luc Martin yaptırım listesinde mi? -> LAMANTIN"
+    ]
+   },
+   {
+    "group": "invented company",
+    "kind": "word, trade and legal form",
+    "asked": 40,
+    "match": 0,
+    "possible": 0,
+    "none": 40,
+    "wrong_entry": 0,
+    "bad": 0,
+    "examples": []
+   }
+  ]
+ },
+ "after": {
+  "ran_at": "2026-12-31T17:00:53.483Z",
+  "seed": 20261231,
+  "size": 40,
+  "lists": [
+   {
+    "id": "OFAC_SDN",
+    "data_date": "2026-12-18",
+    "entries": 19635
+   },
+   {
+    "id": "UN_SC",
+    "data_date": "2026-12-31",
+    "entries": 1008
+   },
+   {
+    "id": "EU_FSF",
+    "data_date": "2026-12-16",
+    "entries": 8009
+   }
+  ],
+  "totals": {
+   "missed": {
+    "asked": 1902,
+    "bad": 51,
+    "percent": 2.7
+   },
+   "false_alarms_people": {
+    "asked": 520,
+    "bad": 11,
+    "percent": 2.1
+   },
+   "false_alarms_people_in_sentences": {
+    "asked": 240,
+    "bad": 5,
+    "percent": 2.1
+   },
+   "false_alarms_companies": {
+    "asked": 40,
+    "bad": 0,
+    "percent": 0
+   }
+  },
+  "ordinary_names_left_out": 41,
+  "ms": {
+   "start": 8004,
+   "median": 5.3,
+   "p95": 21.3,
+   "all": 31402
+  },
+  "rows": [
+   {
+    "group": "listed person",
+    "kind": "name as listed",
+    "asked": 40,
+    "match": 40,
+    "possible": 0,
+    "none": 0,
+    "wrong_entry": 0,
+    "bad": 0,
+    "examples": []
+   },
+   {
+    "group": "listed person",
+    "kind": "one typo",
+    "asked": 40,
+    "match": 28,
+    "possible": 8,
+    "none": 4,
+    "wrong_entry": 0,
+    "bad": 4,
+    "examples": [
+     "U Zaww Lin Aung",
+     "Ian Nikolaevich PUGACHEV",
+     "Ahme Taheri"
+    ]
+   },
+   {
+    "group": "listed person",
+    "kind": "two typos",
+    "asked": 40,
+    "match": 23,
+    "possible": 8,
+    "none": 9,
+    "wrong_entry": 0,
+    "bad": 9,
+    "examples": [
+     "Vhdi HAGHANIAN",
+     "Armin Ghorsi ANBdAAN",
+     "Sheiaf Ahmed Ewis AHMED"
+    ]
+   },
+   {
+    "group": "listed person",
+    "kind": "first and last word only",
+    "asked": 40,
+    "match": 25,
+    "possible": 15,
+    "none": 0,
+    "wrong_entry": 1,
+    "bad": 0,
+    "examples": []
+   },
+   {
+    "group": "listed person",
+    "kind": "surname first",
+    "asked": 40,
+    "match": 40,
+    "possible": 0,
+    "none": 0,
+    "wrong_entry": 0,
+    "bad": 0,
+    "examples": []
+   },
+   {
+    "group": "listed person",
+    "kind": "SURNAME, Given",
+    "asked": 40,
+    "match": 39,
+    "possible": 1,
+    "none": 0,
+    "wrong_entry": 0,
+    "bad": 0,
+    "examples": []
+   },
+   {
+    "group": "listed person",
+    "kind": "first name as an initial",
+    "asked": 40,
+    "match": 32,
+    "possible": 8,
+    "none": 0,
+    "wrong_entry": 1,
+    "bad": 0,
+    "examples": []
+   },
+   {
+    "group": "listed person",
+    "kind": "Mr in front",
+    "asked": 40,
+    "match": 40,
+    "possible": 0,
+    "none": 0,
+    "wrong_entry": 0,
+    "bad": 0,
+    "examples": []
+   },
+   {
+    "group": "listed person",
+    "kind": "lower case",
+    "asked": 40,
+    "match": 40,
+    "possible": 0,
+    "none": 0,
+    "wrong_entry": 0,
+    "bad": 0,
+    "examples": []
+   },
+   {
+    "group": "listed person",
+    "kind": "two words joined",
+    "asked": 40,
+    "match": 30,
+    "possible": 10,
+    "none": 0,
+    "wrong_entry": 0,
+    "bad": 0,
+    "examples": []
+   },
+   {
+    "group": "listed person",
+    "kind": "another transliteration",
+    "asked": 40,
+    "match": 40,
+    "possible": 0,
+    "none": 0,
+    "wrong_entry": 0,
+    "bad": 0,
+    "examples": []
+   },
+   {
+    "group": "listed person",
+    "kind": "CHOE as Choi",
+    "asked": 30,
+    "match": 0,
+    "possible": 30,
+    "none": 0,
+    "wrong_entry": 0,
+    "bad": 0,
+    "examples": []
+   },
+   {
+    "group": "listed person",
+    "kind": "RI as Lee",
+    "asked": 40,
+    "match": 1,
+    "possible": 39,
+    "none": 0,
+    "wrong_entry": 0,
+    "bad": 0,
+    "examples": []
+   },
+   {
+    "group": "listed person",
+    "kind": "Jong as Jeong",
+    "asked": 32,
+    "match": 0,
+    "possible": 32,
+    "none": 0,
+    "wrong_entry": 0,
+    "bad": 0,
+    "examples": []
+   },
+   {
+    "group": "listed person",
+    "kind": "Abdul X as Abd al-X",
+    "asked": 40,
+    "match": 40,
+    "possible": 0,
+    "none": 0,
+    "wrong_entry": 0,
+    "bad": 0,
+    "examples": []
+   },
+   {
+    "group": "listed person",
+    "kind": "Abdul X as AbdulX",
+    "asked": 40,
+    "match": 38,
+    "possible": 2,
+    "none": 0,
+    "wrong_entry": 0,
+    "bad": 0,
+    "examples": []
+   },
+   {
+    "group": "listed person",
+    "kind": "birth year 1 off",
+    "asked": 40,
+    "match": 40,
+    "possible": 0,
+    "none": 0,
+    "wrong_entry": 0,
+    "bad": 0,
+    "examples": []
+   },
+   {
+    "group": "listed person",
+    "kind": "birth year 2 off",
+    "asked": 40,
+    "match": 0,
+    "possible": 40,
+    "none": 0,
+    "wrong_entry": 0,
+    "bad": 0,
+    "examples": []
+   },
+   {
+    "group": "listed person",
+    "kind": "short name, birth year 2 off",
+    "asked": 40,
+    "match": 2,
+    "possible": 25,
+    "none": 13,
+    "wrong_entry": 4,
+    "bad": 13,
+    "examples": [
+     "Hisham QAFISHEH | 1958",
+     "Conrado BRICEÑO | 1956",
+     "Jesus SALAZAR | 1964"
+    ]
+   },
+   {
+    "group": "listed person",
+    "kind": "short name, other country",
+    "asked": 40,
+    "match": 2,
+    "possible": 37,
+    "none": 1,
+    "wrong_entry": 1,
+    "bad": 1,
+    "examples": [
+     "U Za | Netherlands"
+    ]
+   },
+   {
+    "group": "listed person",
+    "kind": "short name, type entity",
+    "asked": 40,
+    "match": 0,
+    "possible": 40,
+    "none": 0,
+    "wrong_entry": 0,
+    "bad": 0,
+    "examples": []
+   },
+   {
+    "group": "listed person in a sentence",
+    "kind": "Is X on a sanctions list?",
+    "asked": 40,
+    "match": 29,
+    "possible": 11,
+    "none": 0,
+    "wrong_entry": 4,
+    "bad": 0,
+    "examples": []
+   },
+   {
+    "group": "listed person in a sentence",
+    "kind": "Is X still sanctioned?",
+    "asked": 40,
+    "match": 24,
+    "possible": 16,
+    "none": 0,
+    "wrong_entry": 3,
+    "bad": 0,
+    "examples": []
+   },
+   {
+    "group": "listed person in a sentence",
+    "kind": "CEO X",
+    "asked": 40,
+    "match": 24,
+    "possible": 16,
+    "none": 0,
+    "wrong_entry": 0,
+    "bad": 0,
+    "examples": []
+   },
+   {
+    "group": "listed person in a sentence",
+    "kind": "Was X delisted by OFAC?",
+    "asked": 40,
+    "match": 30,
+    "possible": 10,
+    "none": 0,
+    "wrong_entry": 0,
+    "bad": 0,
+    "examples": []
+   },
+   {
+    "group": "listed person in a sentence",
+    "kind": "Can we onboard X?",
+    "asked": 40,
+    "match": 20,
+    "possible": 19,
+    "none": 1,
+    "wrong_entry": 1,
+    "bad": 1,
+    "examples": [
+     "Can we onboard PAK SE?"
+    ]
+   },
+   {
+    "group": "listed person in a sentence",
+    "kind": "Payment from X, can we process it?",
+    "asked": 40,
+    "match": 23,
+    "possible": 16,
+    "none": 1,
+    "wrong_entry": 3,
+    "bad": 1,
+    "examples": [
+     "Payment from ‘ABD SHAYKHLAR, can we process it?"
+    ]
+   },
+   {
+    "group": "listed person in a sentence",
+    "kind": "in French",
+    "asked": 40,
+    "match": 30,
+    "possible": 8,
+    "none": 2,
+    "wrong_entry": 2,
+    "bad": 2,
+    "examples": [
+     "Est-ce que Abd ZARQUN est sous sanctions ?",
+     "Est-ce que Aliaksandr ALIASHKEVICH est sous sanctions ?"
+    ]
+   },
+   {
+    "group": "listed person in a sentence",
+    "kind": "in Spanish",
+    "asked": 40,
+    "match": 23,
+    "possible": 17,
+    "none": 0,
+    "wrong_entry": 0,
+    "bad": 0,
+    "examples": []
+   },
+   {
+    "group": "listed person in a sentence",
+    "kind": "in German",
+    "asked": 40,
+    "match": 31,
+    "possible": 9,
+    "none": 0,
+    "wrong_entry": 3,
+    "bad": 0,
+    "examples": []
+   },
+   {
+    "group": "listed person in a sentence",
+    "kind": "in Turkish",
+    "asked": 40,
+    "match": 28,
+    "possible": 12,
+    "none": 0,
+    "wrong_entry": 0,
+    "bad": 0,
+    "examples": []
+   },
+   {
+    "group": "listed person in a sentence",
+    "kind": "second line of a list",
+    "asked": 40,
+    "match": 20,
+    "possible": 20,
+    "none": 0,
+    "wrong_entry": 2,
+    "bad": 0,
+    "examples": []
+   },
+   {
+    "group": "listed company",
+    "kind": "name as listed",
+    "asked": 40,
+    "match": 40,
+    "possible": 0,
+    "none": 0,
+    "wrong_entry": 0,
+    "bad": 0,
+    "examples": []
+   },
+   {
+    "group": "listed company",
+    "kind": "one typo",
+    "asked": 40,
+    "match": 29,
+    "possible": 6,
+    "none": 5,
+    "wrong_entry": 1,
+    "bad": 5,
+    "examples": [
+     "VITABANK PJSx",
+     "NOD PROJECT LLC TRANSPORT COMPANY",
+     "Defense Technology aod Science Research Centre"
+    ]
+   },
+   {
+    "group": "listed company",
+    "kind": "legal form written differently",
+    "asked": 40,
+    "match": 40,
+    "possible": 0,
+    "none": 0,
+    "wrong_entry": 0,
+    "bad": 0,
+    "examples": []
+   },
+   {
+    "group": "listed company",
+    "kind": "legal form left out",
+    "asked": 40,
+    "match": 39,
+    "possible": 0,
+    "none": 1,
+    "wrong_entry": 0,
+    "bad": 1,
+    "examples": [
+     "GALAXY OIL FZ"
+    ]
+   },
+   {
+    "group": "listed company",
+    "kind": "SANAYI, TICARET as San., Tic.",
+    "asked": 40,
+    "match": 40,
+    "possible": 0,
+    "none": 0,
+    "wrong_entry": 0,
+    "bad": 0,
+    "examples": []
+   },
+   {
+    "group": "listed company",
+    "kind": "two words joined",
+    "asked": 40,
+    "match": 32,
+    "possible": 5,
+    "none": 3,
+    "wrong_entry": 1,
+    "bad": 3,
+    "examples": [
+     "LLCAM LOGISTICS",
+     "MEAMARSARL",
+     "ILLUMOVESA"
+    ]
+   },
+   {
+    "group": "listed company",
+    "kind": "Can we pay X?",
+    "asked": 40,
+    "match": 39,
+    "possible": 1,
+    "none": 0,
+    "wrong_entry": 1,
+    "bad": 0,
+    "examples": []
+   },
+   {
+    "group": "listed vessel",
+    "kind": "name as listed",
+    "asked": 40,
+    "match": 40,
+    "possible": 0,
+    "none": 0,
+    "wrong_entry": 0,
+    "bad": 0,
+    "examples": []
+   },
+   {
+    "group": "listed vessel",
+    "kind": "M/V in front",
+    "asked": 40,
+    "match": 40,
+    "possible": 0,
+    "none": 0,
+    "wrong_entry": 0,
+    "bad": 0,
+    "examples": []
+   },
+   {
+    "group": "listed vessel",
+    "kind": "MT in front",
+    "asked": 40,
+    "match": 40,
+    "possible": 0,
+    "none": 0,
+    "wrong_entry": 0,
+    "bad": 0,
+    "examples": []
+   },
+   {
+    "group": "listed vessel",
+    "kind": "IMO number alone",
+    "asked": 40,
+    "match": 40,
+    "possible": 0,
+    "none": 0,
+    "wrong_entry": 0,
+    "bad": 0,
+    "examples": []
+   },
+   {
+    "group": "listed wallet",
+    "kind": "as listed",
+    "asked": 40,
+    "match": 40,
+    "possible": 0,
+    "none": 0,
+    "wrong_entry": 0,
+    "bad": 0,
+    "examples": []
+   },
+   {
+    "group": "listed wallet",
+    "kind": "in upper case",
+    "asked": 40,
+    "match": 40,
+    "possible": 0,
+    "none": 0,
+    "wrong_entry": 0,
+    "bad": 0,
+    "examples": []
+   },
+   {
+    "group": "listed person, alphabet not on the list",
+    "kind": "Cyrillic",
+    "asked": 40,
+    "match": 39,
+    "possible": 1,
+    "none": 0,
+    "wrong_entry": 0,
+    "bad": 0,
+    "examples": []
+   },
+   {
+    "group": "listed person, alphabet not on the list",
+    "kind": "Arabic",
+    "asked": 40,
+    "match": 15,
+    "possible": 18,
+    "none": 7,
+    "wrong_entry": 2,
+    "bad": 7,
+    "examples": [
+     "زهير خزيم",
+     "احسان ایمانی نژاد",
+     "فضل رحيم"
+    ]
+   },
+   {
+    "group": "listed person, alphabet not on the list",
+    "kind": "Hangul",
+    "asked": 40,
+    "match": 0,
+    "possible": 36,
+    "none": 4,
+    "wrong_entry": 0,
+    "bad": 4,
+    "examples": [
+     "변원군",
+     "촤찬일",
+     "량수니오"
+    ]
+   },
+   {
+    "group": "ordinary person",
+    "kind": "English",
+    "asked": 40,
+    "match": 0,
+    "possible": 0,
+    "none": 40,
+    "wrong_entry": 0,
+    "bad": 0,
+    "examples": []
+   },
+   {
+    "group": "ordinary person",
+    "kind": "German",
+    "asked": 40,
+    "match": 0,
+    "possible": 0,
+    "none": 40,
+    "wrong_entry": 0,
+    "bad": 0,
+    "examples": []
+   },
+   {
+    "group": "ordinary person",
+    "kind": "French",
+    "asked": 40,
+    "match": 0,
+    "possible": 0,
+    "none": 40,
+    "wrong_entry": 0,
+    "bad": 0,
+    "examples": []
+   },
+   {
+    "group": "ordinary person",
+    "kind": "Spanish",
+    "asked": 40,
+    "match": 0,
+    "possible": 1,
+    "none": 39,
+    "wrong_entry": 0,
+    "bad": 1,
+    "examples": [
+     "Javier Fernández -> Ismael ZAMBADA GARCIA"
+    ]
+   },
+   {
+    "group": "ordinary person",
+    "kind": "Italian",
+    "asked": 40,
+    "match": 0,
+    "possible": 0,
+    "none": 40,
+    "wrong_entry": 0,
+    "bad": 0,
+    "examples": []
+   },
+   {
+    "group": "ordinary person",
+    "kind": "Polish",
+    "asked": 40,
+    "match": 0,
+    "possible": 0,
+    "none": 40,
+    "wrong_entry": 0,
+    "bad": 0,
+    "examples": []
+   },
+   {
+    "group": "ordinary person",
+    "kind": "Turkish",
+    "asked": 40,
+    "match": 0,
+    "possible": 0,
+    "none": 40,
+    "wrong_entry": 0,
+    "bad": 0,
+    "examples": []
+   },
+   {
+    "group": "ordinary person",
+    "kind": "Russian",
+    "asked": 40,
+    "match": 0,
+    "possible": 4,
+    "none": 36,
+    "wrong_entry": 0,
+    "bad": 4,
+    "examples": [
+     "Tatiana Ivanov -> Tatyana Grigoryevna IVANOVA",
+     "Alexander Morozov -> Alexandr MOROZOV",
+     "Dmitry Ivanov -> Dmitriy Olegovich IVANOV"
+    ]
+   },
+   {
+    "group": "ordinary person",
+    "kind": "Russian, Cyrillic",
+    "asked": 40,
+    "match": 0,
+    "possible": 1,
+    "none": 39,
+    "wrong_entry": 0,
+    "bad": 1,
+    "examples": [
+     "Дмитрий Лебедев -> Dmitri Alekseevich LEBEDEV"
+    ]
+   },
+   {
+    "group": "ordinary person",
+    "kind": "Arabic",
+    "asked": 40,
+    "match": 3,
+    "possible": 1,
+    "none": 36,
+    "wrong_entry": 0,
+    "bad": 4,
+    "examples": [
+     "Mohammed Haddad -> Mohammad Samir HADDAD",
+     "Mohammed Al Shammari -> Muhammad Hadi 'Abd-al-Rahman Fayhan Sharban AL-'ANZI",
+     "Youssef Aziz -> Sa'id Yusif Ali Abu AZIZAH"
+    ]
+   },
+   {
+    "group": "ordinary person",
+    "kind": "South Asian",
+    "asked": 40,
+    "match": 0,
+    "possible": 0,
+    "none": 40,
+    "wrong_entry": 0,
+    "bad": 0,
+    "examples": []
+   },
+   {
+    "group": "ordinary person",
+    "kind": "Chinese",
+    "asked": 40,
+    "match": 0,
+    "possible": 0,
+    "none": 40,
+    "wrong_entry": 0,
+    "bad": 0,
+    "examples": []
+   },
+   {
+    "group": "ordinary person",
+    "kind": "Korean",
+    "asked": 40,
+    "match": 0,
+    "possible": 1,
+    "none": 39,
+    "wrong_entry": 0,
+    "bad": 1,
+    "examples": [
+     "Kang Sung-min -> Min KANG"
+    ]
+   },
+   {
+    "group": "ordinary person in a sentence",
+    "kind": "Is X still sanctioned?",
+    "asked": 40,
+    "match": 0,
+    "possible": 0,
+    "none": 40,
+    "wrong_entry": 0,
+    "bad": 0,
+    "examples": []
+   },
+   {
+    "group": "ordinary person in a sentence",
+    "kind": "CEO X",
+    "asked": 40,
+    "match": 0,
+    "possible": 1,
+    "none": 39,
+    "wrong_entry": 0,
+    "bad": 1,
+    "examples": [
+     "CEO Javier Fernández -> Ismael ZAMBADA GARCIA"
+    ]
+   },
+   {
+    "group": "ordinary person in a sentence",
+    "kind": "Can we onboard X?",
+    "asked": 40,
+    "match": 1,
+    "possible": 0,
+    "none": 39,
+    "wrong_entry": 0,
+    "bad": 1,
+    "examples": [
+     "Can we onboard Mohammed Otaibi? -> Mohammad AL-OTAIBI"
+    ]
+   },
+   {
+    "group": "ordinary person in a sentence",
+    "kind": "Payment from X, can we process it?",
+    "asked": 40,
+    "match": 2,
+    "possible": 0,
+    "none": 38,
+    "wrong_entry": 0,
+    "bad": 2,
+    "examples": [
+     "Payment from Youssef Aziz, can we process it? -> Sa'id Yusif Ali Abu AZIZAH",
+     "Payment from Mohammed Otaibi, can we process it? -> Mohammad AL-OTAIBI"
+    ]
+   },
+   {
+    "group": "ordinary person in a sentence",
+    "kind": "in French",
+    "asked": 40,
+    "match": 0,
+    "possible": 0,
+    "none": 40,
+    "wrong_entry": 0,
+    "bad": 0,
+    "examples": []
+   },
+   {
+    "group": "ordinary person in a sentence",
+    "kind": "in Turkish",
+    "asked": 40,
+    "match": 1,
+    "possible": 0,
+    "none": 39,
+    "wrong_entry": 0,
+    "bad": 1,
+    "examples": [
+     "Mohammed Otaibi yaptırım listesinde mi? -> Mohammad AL-OTAIBI"
+    ]
+   },
+   {
+    "group": "invented company",
+    "kind": "word, trade and legal form",
+    "asked": 40,
+    "match": 0,
+    "possible": 0,
+    "none": 40,
+    "wrong_entry": 0,
+    "bad": 0,
+    "examples": []
+   }
+  ]
+ }
+}

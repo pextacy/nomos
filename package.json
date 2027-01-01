@@ -1,0 +1,31 @@
+{
+  "name": "nomos",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Is this company real, and is it on a list? Answers with the source attached.",
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "lists": "node lists/build.ts",
+    "lists:refresh": "node lists/build.ts --refresh",
+    "bench": "node bench/run.ts",
+    "start": "node src/serve.ts",
+    "cases:check": "node cases/check.ts",
+    "cases:run": "node cases/run.ts",
+    "cases:export": "node cases/export.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test tests/*.test.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "fast-xml-parser": "^5.12.2",
+    "js-yaml": "^5.6.2",
+    "typescript": "^7.1.2",
+    "viem": "^2.58.15"
+  },
+  "overrides": {
+    "ws": "^8.23.2"
+  }
+}

@@ -1,0 +1,101 @@
+# A registered YAML is public and cannot be edited in place: a change needs updateMiner.
+version: "1"
+kind: miner
+slug: nomos-registry
+protocol: generic
+name: Nomos Company Register Lookup (GLEIF)
+description: >-
+  Looks a company up in the public GLEIF register of legal entities by name, LEI or national register
+  number, and compares the country asked about with the country on record. Returns the legal name,
+  register number, whether the entity is active, jurisdiction, registered address and creation date,
+  with a source link and the date of the data. Covers only entities that hold a Legal Entity
+  Identifier (LEI), so "not found" does not mean that a company does not exist. It has no directors,
+  shareholders or beneficial owners.
+base_url: https://nomos-production-efbb2e75.up.railway.app
+
+endpoints:
+  - path: /registry
+    external_path: /registry
+    method: GET
+    description: >-
+      Look up one company in the GLEIF register. Send only the name or identifier in "company" and the
+      country in "jurisdiction". Returns legal_name, registration_id, active (true or false from the
+      matched record, null when no record matched, when several companies fit the name equally well, when the
+      company is in liquidation or insolvency, or when the status is unknown), jurisdiction, registered_address, incorporated, other candidates and a summary in plain English.
+    intents: [CORPORATE_REGISTRY_LOOKUP_GENERAL]
+    params:
+      query:
+        required:
+          - name: company
+            type: string
+            intents: ["*"]
+            description: >-
+              One company: its name as written in the question, with its legal form (Ltd, GmbH, SA) and
+              in any alphabet, or its 20-character LEI, or its national register number. If the
+              question gives both a name and a register number, send both, for example
+              "Example Ltd, company number 12345678". Use the fullest name the
+              question gives, and send no other text. Do not put the country here. At most 300
+              characters, with at least one letter or digit.
+        optional:
+          - name: jurisdiction
+            type: string
+            intents: ["*"]
+            description: >-
+              Country or state of registration, as an English name or an ISO 3166 code, for example
+              "Germany", "DE" or "US-DE". Always send it when the question names or implies a country:
+              it separates companies that share a name. Leave it out when no place is given. At most 100
+              characters.
+
+semantics:
+  signal_mapping:
+    label_field: verdict
+    reason_field: summary
+  supported_intents:
+    - CORPORATE_REGISTRY_LOOKUP_GENERAL
+
+intent_mapping:
+  CORPORATE_REGISTRY_LOOKUP_GENERAL:
+    endpoint: /registry
+    input:
+      company:
+        from: company
+        how: "Company name with its legal form, LEI or register number, as written in the question."
+      jurisdiction:
+        from: jurisdiction
+        how: "Country or state of registration, as an English name or an ISO 3166 code."
+    output:
+      legal_name: { path: legal_name }
+      registration_id: { path: registration_id }
+      active: { path: active }
+      jurisdiction: { path: jurisdiction }
+      registered_address: { path: registered_address }
+      incorporated: { path: incorporated }
+
+errors:
+  message_path: error.message
+  code_path: error.code
+
+limitations:
+  - code: MAX_PARAM_LENGTH
+    message: company must be at most 300 characters
+    param: company
+    property: length
+    value_num: 300
+    operator: lte
+  - code: MAX_PARAM_LENGTH
+    message: jurisdiction must be at most 100 characters; a longer value is not used, and the answer says so
+    param: jurisdiction
+    property: length
+    value_num: 100
+    operator: lte
+  # GLEIF allows about 60 requests a minute and one lookup can use up to 4 of them.
+  - code: UPSTREAM_RATE_LIMIT
+    message: GLEIF allows about 60 requests a minute and a lookup uses up to 4, so 15 lookups a minute
+    property: rate
+    value_num: 15
+    window_seconds: 60
+
+rate_limit_per_sec: 1
+cache_ttl_sec: 0
+circuit_threshold: 5
+circuit_cooldown_seconds: 60

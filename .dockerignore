@@ -1,0 +1,9 @@
+# Keeps private cases, raw downloads and local files out of the build context.
+node_modules
+cases
+bench
+lists/raw
+tests
+evidence
+docs
+.env*
