@@ -17,9 +17,10 @@ A name match is a candidate, not an identification. Nothing here is a clearance 
 
 **What is different about it.** It is built for the inputs on which simple screening goes silent: "San. ve Tic." for "Sanayi ve Ticaret", a Cyrillic letter inside HAMAS, a name inside a question, a wallet address with a missing character, a company in liquidation that its register still calls active. Text that it cannot read is reported as "not screened", never as "none found".
 
-**Try it:** https://nomos-production-efbb2e75.up.railway.app
+**Try it:** https://nomos-production-efbb2e75.up.railway.app  
+**Demo, 2 minutes:** https://pextacy.github.io/nomos/
 
-**Status on 1 January 2027:** hosted on Railway from the Dockerfile in this repository. The 149 evaluation cases were uploaded to the Telegraph pool and wait for its material check. [evidence/](evidence/mcp-request.md) holds a real request through Telegraph MCP.
+**Status on 1 January 2027:** hosted on Railway from the Dockerfile in this repository. Two miners are registered on Ethereum Sepolia and passed the node's validation (7980 with 5 of 5 questions, 7981 with 3 of 5), and 149 evaluation cases were uploaded to the Telegraph pool: [registration.md](evidence/registration.md). A real request through Telegraph MCP is in [mcp-request.md](evidence/mcp-request.md).
 
 ## Quick start
 
