@@ -10,9 +10,10 @@ import { bundle, gleif, lei } from "./helpers.ts";
 
 const TOP = "version kind id slug protocol name description base_url input_schema output_schema intent_mapping polling cache_ttl_sec rate_limit_per_sec circuit_threshold circuit_cooldown_seconds docs limitations errors auth endpoints semantics on_chain".split(" ");
 const ENDPOINT = "path external_path method description intents params endpoint_base_url content_type multipart_fields param_map".split(" ");
-const PARAM = ["name", "type", "intents", "description", "accepted_fields"];
+/** The page also names accepted_fields, but the node refused our list of them on 1 January 2027. */
+const PARAM = ["name", "type", "intents", "description"];
 
-interface Param { name: string; type: string; intents: string[]; description: string; accepted_fields?: { value: string; intents: string[]; description: string }[] }
+interface Param { name: string; type: string; intents: string[]; description: string }
 interface Miner {
   [key: string]: unknown;
   version: unknown; kind: string; slug: string; protocol: string; name: string; base_url: string;
@@ -56,6 +57,10 @@ for (const { file, intent, query, bad, inputs, outputs, limits } of FILES) {
     assert.ok(["bittensor", "generic"].includes(y.protocol));
     assert.ok(y.name);
     assert.match(y.base_url, /^https:\/\//);
+    // The page calls the two schemas optional; the node refused a file without them.
+    for (const k of ["input_schema", "output_schema"]) assert.equal((y[k] as { type?: string } | undefined)?.type, "object", k);
+    const asked = (y.input_schema as { properties: object; required: string[] });
+    assert.deepEqual(Object.keys(asked.properties).sort(), params.map((p) => p.name).sort());
     only(y.semantics, ["signal_mapping", "supported_intents"]);
     only(y.semantics.signal_mapping, ["confidence_field", "label_field", "reason_field"]);
     only(y.errors, ["message_path", "code_path", "status_path", "success_values"]);
@@ -78,7 +83,6 @@ for (const { file, intent, query, bad, inputs, outputs, limits } of FILES) {
       assert.ok(["string", "integer", "number", "boolean", "array", "object"].includes(p.type));
       assert.ok(p.description);
       for (const i of p.intents) assert.ok(i === "*" || i === intent);
-      for (const f of p.accepted_fields ?? []) only(f, ["value", "intents", "description"]);
     }
   });
 

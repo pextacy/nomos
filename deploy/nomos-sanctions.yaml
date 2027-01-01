@@ -55,23 +55,54 @@ endpoints:
           - name: type
             type: string
             intents: ["*"]
-            description: What the name belongs to. Leave out when the question does not make it clear.
-            accepted_fields:
-              - value: person
-                intents: ["*"]
-                description: A natural person.
-              - value: entity
-                intents: ["*"]
-                description: A company, organisation or group.
-              - value: vessel
-                intents: ["*"]
-                description: A ship.
-              - value: aircraft
-                intents: ["*"]
-                description: An aircraft.
-              - value: other
-                intents: ["*"]
-                description: Listed, but none of the above.
+            description: >-
+              What the name belongs to, one of: person, entity (a company, organisation or group),
+              vessel (a ship), aircraft, other. Leave out when the question does not make it clear.
+
+input_schema:
+  type: object
+  required: [name]
+  properties:
+    name:
+      type: string
+      minLength: 1
+      maxLength: 300
+      description: The name or wallet address to screen. Several names are separated by semicolons.
+    country:
+      type: string
+      maxLength: 100
+      description: English name or ISO 3166-1 code.
+    birth_year:
+      type: integer
+      minimum: 1800
+    type:
+      type: string
+      enum: [person, entity, vessel, aircraft, other]
+
+output_schema:
+  type: object
+  properties:
+    name: { type: string }
+    verdict:
+      type: string
+      description: match, possible or none.
+    matched:
+      type: boolean
+      description: true for a listed name, false when none was found, null when undecided or when the text cannot be screened.
+    match_score: { type: number, minimum: 0, maximum: 1 }
+    summary: { type: string }
+    matches:
+      type: array
+      description: The matching list entries, each with its reasons and its source.
+      items: { type: object }
+    lists:
+      type: array
+      description: The lists checked.
+      items: { type: string }
+    stale: { type: boolean }
+    sources:
+      type: array
+      items: { type: object }
 
 semantics:
   signal_mapping:

@@ -46,6 +46,36 @@ endpoints:
               it separates companies that share a name. Leave it out when no place is given. At most 100
               characters.
 
+input_schema:
+  type: object
+  required: [company]
+  properties:
+    company:
+      type: string
+      minLength: 1
+      maxLength: 300
+      description: Company name with its legal form, LEI or national register number.
+    jurisdiction:
+      type: string
+      maxLength: 100
+      description: Country or state of registration, as an English name or an ISO 3166 code.
+
+output_schema:
+  type: object
+  properties:
+    verdict:
+      type: string
+      description: match, possible or none.
+    legal_name: { type: string, description: null when no single record matched or the register does not give it. }
+    registration_id: { type: string, description: null when no single record matched or the register does not give it. }
+    active:
+      type: boolean
+      description: null when nothing matched, when several companies fit, in liquidation, or when the status is unknown.
+    jurisdiction: { type: string, description: null when no single record matched or the register does not give it. }
+    registered_address: { type: string, description: null when no single record matched or the register does not give it. }
+    incorporated: { type: string, description: null when no single record matched or the register does not give it. }
+    summary: { type: string }
+
 semantics:
   signal_mapping:
     label_field: verdict
